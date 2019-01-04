@@ -54,11 +54,27 @@ Submit an idea for a command or function that Abbot could learn.
 ### Example:
 `?idea Make Abbot sing Happy Birthday to me on my birthday.`
 
+## `?joke [type [joke type]]`
+Tell a joke.  Optionally get a specific type of joke.
+
+### Arguments:
+* `type [joke type]`: The type of joke to tell.  If no type given, lists the available types.
+### Examples:
+`?joke`: Gives a random joke from the available joke types.  
+`?joke type`: Displays the type of jokes available.  
+`?joke type CleanJokes`: Tells a joke of type CleanJokes.  
+
 ## `?pick`
 Pick a random non-bot user from the server.
 
 ## `?ping`
 Test Abbot's latency.
+
+## `?poll <choice1, choice2, ..., choiceN>`
+Create a poll from the given list of items.  Separate each choice by a comma.  The options will be displayed in a numbered list and an emoji will be added to the message for others to vote on.
+
+### Arguments:
+* `<choiceN>`: A item to be voted on.
 
 ## `?presence <text>`
 Change Abbot's status text.
